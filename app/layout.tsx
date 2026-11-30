@@ -7,10 +7,10 @@ import { ThemeProvider } from "@/components/theme-provider"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Thokozile Msoni - Cybersecurity Portfolio",
+  title: "Thokozile Chama Msoni | Cybersecurity & IT Support",
   description:
-    "Portfolio of Thokozile Msoni, a cybersecurity student at ZCAS University with a passion for innovation and technology.",
-    generator: 'v0.app'
+    "Explore the portfolio of Thokozile Chama Msoni: cybersecurity, IT support, technology projects, and community leadership in Lusaka, Zambia.",
+  generator: "v0.app",
 }
 
 export default function RootLayout({

@@ -13,6 +13,7 @@ import { DecorativeIcons } from "@/components/decorative-icons"
 import { FloatingIcons } from "@/components/floating-icons"
 import { SectionIcons } from "@/components/section-icons"
 import { ContactSection } from "@/components/contact-section"
+import { HeroSection } from "@/components/hero-section"
 import { Users, Award } from "lucide-react"
 import { Mail } from "lucide-react"
 import { ExternalLink } from "lucide-react"
@@ -39,50 +40,7 @@ export default function Home() {
         <NavMenu />
 
         <main className="mt-16">
-          {/* Hero Section */}
-          <section className="flex flex-col-reverse md:flex-row items-center justify-between gap-8 py-16">
-            <div className="w-full md:w-1/2 space-y-6">
-              <h1 className="text-5xl md:text-6xl font-bold text-gradient-blue-green leading-tight">Hello!</h1>
-              <div className="w-20 h-1 bg-gradient-blue-green"></div>
-              <p className="text-xl text-slate-700">
-                I'm Thokozile Msoni, a cybersecurity professional with a creative approach to solving complex
-                technological challenges. My work combines technical expertise with innovative thinking to develop
-                robust security solutions.
-              </p>
-              <div className="flex flex-wrap gap-2 mt-2">
-                <span className="bg-gradient-blue-green text-white px-3 py-1 rounded-full text-sm">
-                  Network Security
-                </span>
-                <span className="bg-gradient-blue-green text-white px-3 py-1 rounded-full text-sm">
-                  Artificial Intelligence
-                </span>
-                <span className="bg-gradient-blue-green text-white px-3 py-1 rounded-full text-sm">
-                  Web Development
-                </span>
-              </div>
-              <p className="text-lg italic font-medium text-gradient-blue-green">"Create more, consume less"</p>
-              <div className="flex gap-4 pt-4">
-                <Button className="bg-gradient-blue-green hover:opacity-90">View Projects</Button>
-                <Button
-                  variant="outline"
-                  className="border-primary-500 text-primary-600 hover:bg-primary-50 bg-transparent"
-                >
-                  Contact Me
-                </Button>
-              </div>
-            </div>
-            <div className="w-full md:w-1/2 flex justify-center items-center">
-              <div className="image-frame w-full max-w-md transform hover:scale-105 transition-transform duration-300">
-                <Image
-                  src="/images/security-sea.jpg"
-                  alt="Security in a Sea of Foes"
-                  width={500}
-                  height={700}
-                  className="w-full h-auto"
-                />
-              </div>
-            </div>
-          </section>
+          <HeroSection />
 
           {/* Resume Download Section */}
           <section className="py-16 relative">
