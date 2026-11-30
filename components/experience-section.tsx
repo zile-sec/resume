@@ -8,11 +8,32 @@ import { CertificateModal } from "@/components/certificate-modal"
 export function ExperienceSection() {
   const experiences = [
     {
-      title: "Cybersecurity Intern",
-      company: "Wilsescybersecurity",
-      period: "August - November 2024",
+      title: "Chief Technology Officer",
+      company: "The N-ventory Group · Part-time",
+      period: "2026 – Present",
       description:
-        "Gained hands-on experience in managing complex cybersecurity challenges through the Global Cybersecurity Remote Internship Initiative, focusing on threat analysis, ethical hacking, and network security.",
+        "Lead technology strategy and delivery across a four-subsidiary group spanning fashion, beauty, agriculture, and digital commerce. Own software, network, and digital-infrastructure decisions, including the e-commerce platform behind The Hive.",
+    },
+    {
+      title: "IT Support Intern",
+      company: "Ministry of Water Development and Sanitation",
+      period: "April – July 2026",
+      description:
+        "Provided first- and second-line support to 60+ staff across two sites. Restored a fibre link, rebuilt and documented the departmental server room, installed a UPS, and drafted maintenance procedures to reduce repeat support issues.",
+    },
+    {
+      title: "Brand Ambassador",
+      company: "Smart Zambia",
+      period: "2025",
+      description:
+        "Represented national digital-transformation initiatives and helped grow regional technology-community engagement.",
+    },
+    {
+      title: "Cyber Security Analyst Intern",
+      company: "Wilses Cybersecurity Solutions",
+      period: "August – December 2024",
+      description:
+        "Led interns building MALICE, a Python and TensorFlow neural-network model for spotting anomalous network traffic. Investigated PCAP captures and host logs, and prepared threat-analysis and vulnerability-assessment reports.",
       certificate: {
         title: "Global Cybersecurity Remote Internship Certificate",
         imageUrl: "/images/wilses-cert.png",
@@ -21,21 +42,21 @@ export function ExperienceSection() {
       },
     },
     {
-      title: "Brand Ambassador",
-      company: "Smart Zambia",
-      period: "2025",
+      title: "Administrative & Helpdesk Intern",
+      company: "Omni Express",
+      period: "November 2023 – February 2024",
       description:
-        "Championing technological innovations and empowering regional initiatives to foster a dynamic tech community.",
+        "Handled customer enquiries and hardware/software troubleshooting across phone, email, and chat. Supported social media and Canva content, bookkeeping, and shipment tracking.",
     },
   ]
 
   const education = [
     {
-      degree: "Bachelor's Degree in Cybersecurity",
-      institution: "ZCAS University",
-      period: "2023 - Present",
+      degree: "BSc Cyber Security",
+      institution: "ZCAS University · Lusaka",
+      period: "2023 – 2027 (expected August 2027)",
       description:
-        "Currently pursuing a comprehensive education in cybersecurity principles, network defense, ethical hacking, and security management.",
+        "Final-year undergraduate study in cybersecurity, with practical experience in IT support, security operations, and network defense.",
     },
     {
       degree: "Google Africa Developer Program",
@@ -71,11 +92,10 @@ export function ExperienceSection() {
       },
     },
     {
-      degree: "Digital Communication Certification",
-      institution: "Cisco Networking Academy",
-      period: "2023",
-      description:
-        "Completed training in digital communication principles and practices, enhancing skills in secure information exchange and communication protocols.",
+      degree: "Grade 12 School Certificate",
+      institution: "St Ambrose Boys Secondary School",
+      period: "2019 – 2021",
+      description: "Completed secondary education and earned the Grade 12 School Certificate.",
     },
   ]
 

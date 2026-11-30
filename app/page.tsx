@@ -1,7 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { ProjectCard } from "@/components/project-card"
 import { NavMenu } from "@/components/nav-menu"
 import { ExperienceSection } from "@/components/experience-section"
 import { RetroComputer } from "@/components/retro-computer"
@@ -14,13 +13,14 @@ import { FloatingIcons } from "@/components/floating-icons"
 import { SectionIcons } from "@/components/section-icons"
 import { ContactSection } from "@/components/contact-section"
 import { HeroSection } from "@/components/hero-section"
+import { GitHubProjectsSection } from "@/components/github-projects-section"
 import { Users, Award } from "lucide-react"
 import { Mail } from "lucide-react"
 import { ExternalLink } from "lucide-react"
 
 export default function Home() {
   return (
-    <div className="relative min-h-screen bg-slate-50">
+    <div className="relative min-h-screen overflow-x-clip bg-slate-50">
       <CyberBackground />
       <RetroBackground />
       <DecorativeIcons />
@@ -53,37 +53,7 @@ export default function Home() {
             <ResumeDownload resumeUrl="https://docs.google.com/document/d/1j7VDXhcyHmkZ2ZyaToRYcDr4oQeVNqkx/edit" />
           </section>
 
-          {/* Projects Section */}
-          <section id="projects" className="py-16 relative">
-            <SectionIcons section="projects" />
-            <h2 className="text-4xl font-bold text-gradient-blue-green mb-2">Projects</h2>
-            <div className="w-20 h-1 bg-gradient-blue-green mb-8"></div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              <ProjectCard
-                title="MALICE"
-                description="An advanced neural network system designed to detect and analyze potential cybersecurity threats in real-time."
-                imageUrl="/images/neural-network.jpg"
-                githubUrl="https://github.com/zile-sec/MALICE-.git"
-                technologies={["Python", "TensorFlow", "Cybersecurity", "Machine Learning"]}
-              />
-              <ProjectCard
-                title="Zed Blockchain Portal"
-                description="A comprehensive blockchain portal that provides secure and transparent transaction management."
-                imageUrl="/images/blockchain-portal.jpg"
-                githubUrl="https://github.com/zile-sec/zed-portal.git"
-                technologies={["Blockchain", "JavaScript", "React", "Web3"]}
-                className="md:translate-y-12"
-              />
-              <ProjectCard
-                title="Minimalist Clock App"
-                description="A sleek, minimalist clock application with customizable features and intuitive user interface."
-                imageUrl="/images/clock-app.jpg"
-                githubUrl="https://github.com/zile-sec/MY_clock.git"
-                technologies={["Flutter", "Dart", "UI/UX", "Mobile Development"]}
-                className="lg:translate-y-24"
-              />
-            </div>
-          </section>
+          <GitHubProjectsSection />
 
           {/* Experience Section */}
           <section className="relative">
