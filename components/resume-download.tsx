@@ -19,7 +19,7 @@ export function ResumeDownload({ resumeUrl, className }: ResumeDownloadProps) {
 
   return (
     <div className={`${className || ""}`}>
-      <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+      <div className="overflow-hidden rounded-xl border border-white/70 bg-white/85 shadow-xl backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl dark:border-slate-600/70 dark:bg-slate-950/85">
         <div className="p-6 md:p-8">
           <div className="flex flex-col md:flex-row items-center justify-center gap-6 mb-6">
             <div className="flex items-center justify-center w-20 h-20 bg-gradient-blue-green rounded-full">

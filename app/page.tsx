@@ -7,7 +7,6 @@ import { RetroComputer } from "@/components/retro-computer"
 import { CyberBackground } from "@/components/cyber-background"
 import { RetroBackground } from "@/components/retro-background"
 import { CommunityCard } from "@/components/community-card"
-import { ResumeDownload } from "@/components/resume-download"
 import { DecorativeIcons } from "@/components/decorative-icons"
 import { FloatingIcons } from "@/components/floating-icons"
 import { SectionIcons } from "@/components/section-icons"
@@ -41,17 +40,6 @@ export default function Home() {
 
         <main className="mt-16">
           <HeroSection />
-
-          {/* Resume Download Section */}
-          <section className="py-16 relative">
-            <div className="absolute -top-10 -left-10 opacity-5">
-              <Image src="/images/decorative/clipboard-gear.jpeg" alt="Clipboard" width={100} height={100} />
-            </div>
-            <div className="absolute -bottom-10 -right-10 opacity-5">
-              <Image src="/images/decorative/certificate-check.jpeg" alt="Certificate" width={80} height={80} />
-            </div>
-            <ResumeDownload resumeUrl="https://docs.google.com/document/d/1j7VDXhcyHmkZ2ZyaToRYcDr4oQeVNqkx/edit" />
-          </section>
 
           <GitHubProjectsSection />
 

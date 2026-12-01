@@ -1,6 +1,7 @@
-import Image from "next/image"
 import Link from "next/link"
 import { ArrowDownRight, ArrowUpRight } from "lucide-react"
+import { HeroImageRotator } from "@/components/hero-image-rotator"
+import { ResumeDownload } from "@/components/resume-download"
 
 const focusAreas = ["Cybersecurity", "IT support", "Community building"]
 
@@ -22,8 +23,10 @@ export function HeroSection() {
         <h2 className="mx-auto mt-8 max-w-4xl text-balance text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl md:text-5xl lg:text-6xl dark:text-white">
           I make technology <span className="text-gradient-blue-green">work for people.</span>
         </h2>
-        <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-700 sm:text-lg dark:text-slate-300">
-          Final-year cybersecurity student, IT support practitioner, and community builder. I bring people and technology together to solve practical problems and make systems more secure.
+        <p className="mx-auto mt-5 max-w-3xl text-base leading-7 text-slate-700 sm:text-lg dark:text-slate-300">
+          Final-year Cyber Security student, IT practitioner, and technology community builder. I connect people,
+          process, and technology, turning complex technical challenges into practical, secure solutions for the
+          communities and organisations they serve.
         </p>
 
         <ul aria-label="Areas of focus" className="mt-7 flex flex-wrap justify-center gap-2">
@@ -58,23 +61,15 @@ export function HeroSection() {
           </Link>
         </div>
 
-        <div className="relative mx-auto mt-12 max-w-lg sm:mt-16">
-          <div aria-hidden="true" className="absolute -left-3 top-5 h-full w-full border border-emerald-500/50" />
-          <div className="image-frame relative mx-auto max-w-md transition-transform duration-300 hover:-translate-y-1">
-            <Image
-              src="/images/security-sea.jpg"
-              alt="Visual representing cybersecurity work and digital protection"
-              width={700}
-              height={500}
-              priority
-              className="aspect-[4/3] w-full object-cover"
-              sizes="(max-width: 640px) 90vw, 448px"
+        <section aria-label="Resume resources" className="mx-auto mt-12 sm:mt-16">
+          <HeroImageRotator />
+          <div className="-mt-[34rem] flex min-h-[34rem] items-center justify-center px-4 pb-8 sm:-mt-[28rem] sm:min-h-[28rem]">
+            <ResumeDownload
+              resumeUrl="https://docs.google.com/document/d/1j7VDXhcyHmkZ2ZyaToRYcDr4oQeVNqkx/edit"
+              className="relative z-10 w-full max-w-2xl"
             />
           </div>
-          <span className="absolute -bottom-4 right-0 rounded-sm border border-blue-500/30 bg-white px-3 py-2 text-xs font-semibold uppercase tracking-wider text-slate-700 shadow-sm dark:bg-slate-950 dark:text-slate-200">
-            Create more, consume less
-          </span>
-        </div>
+        </section>
       </div>
     </section>
   )
