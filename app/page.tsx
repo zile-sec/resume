@@ -83,22 +83,21 @@ export default function Home() {
                     </div>
                   </div>
                   <div className="w-full md:w-2/3 text-center md:text-left">
-                    <h3 className="text-2xl md:text-3xl font-bold text-gradient-blue-green mb-4">The Spider-Verse</h3>
+                    <h3 className="text-2xl md:text-3xl font-bold text-gradient-blue-green mb-4">Digital Assembly</h3>
                     <p className="text-lg text-slate-700 leading-relaxed">
-                      I founded and manage The Spider-Verse, a cross-disciplinary professional community dedicated to
-                      advancing technical careers. This platform serves as a focused hub where developers, engineers,
-                      and IT professionals showcase their latest works and engage in the strategic analysis of critical
-                      technology trends.
+                      I founded and moderate Digital Assembly, a growing daily.dev community focused on cybersecurity,
+                      AI/ML, DevOps, and cloud. I curate technical discussions and resources, and uphold community
+                      guidelines that keep engagement constructive and on-topic.
                     </p>
                     <div className="mt-6">
                       <a
-                        href="https://dly.to/RCXdaIN3Si2"
+                        href="https://dly.to/EvSrjcFpDKq"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-block"
                       >
                         <Button className="bg-gradient-blue-green hover:opacity-90">
-                          Join The Spider-Verse
+                          Join Digital Assembly
                           <ExternalLink className="ml-2 h-4 w-4" />
                         </Button>
                       </a>
@@ -116,8 +115,8 @@ export default function Home() {
             <div className="w-20 h-1 bg-gradient-blue-green mb-8"></div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <CommunityCard
-                title="Tech Community Leader"
-                description="Active participant in the tech community, sharing insights on cybersecurity, project updates, and engaging in thought-provoking discussions on daily.dev, where I also manage my own squad."
+                title="Digital Assembly Founder & Moderator"
+                description="Founded and moderate a growing daily.dev community focused on cybersecurity, AI/ML, DevOps, and cloud—curating useful technical discussions and resources while keeping engagement constructive and on-topic."
                 backgroundImage="/placeholder.svg?key=tech-community"
                 icon={<Users size={180} strokeWidth={1} />}
               />
