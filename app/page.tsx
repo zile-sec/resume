@@ -1,25 +1,25 @@
 import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { ProjectCard } from "@/components/project-card"
 import { NavMenu } from "@/components/nav-menu"
 import { ExperienceSection } from "@/components/experience-section"
 import { RetroComputer } from "@/components/retro-computer"
 import { CyberBackground } from "@/components/cyber-background"
 import { RetroBackground } from "@/components/retro-background"
 import { CommunityCard } from "@/components/community-card"
-import { ResumeDownload } from "@/components/resume-download"
 import { DecorativeIcons } from "@/components/decorative-icons"
 import { FloatingIcons } from "@/components/floating-icons"
 import { SectionIcons } from "@/components/section-icons"
 import { ContactSection } from "@/components/contact-section"
+import { HeroSection } from "@/components/hero-section"
+import { GitHubProjectsSection } from "@/components/github-projects-section"
 import { Users, Award } from "lucide-react"
 import { Mail } from "lucide-react"
 import { ExternalLink } from "lucide-react"
 
 export default function Home() {
   return (
-    <div className="relative min-h-screen bg-slate-50">
+    <div className="relative min-h-screen overflow-x-clip bg-slate-50">
       <CyberBackground />
       <RetroBackground />
       <DecorativeIcons />
@@ -39,93 +39,9 @@ export default function Home() {
         <NavMenu />
 
         <main className="mt-16">
-          {/* Hero Section */}
-          <section className="flex flex-col-reverse md:flex-row items-center justify-between gap-8 py-16">
-            <div className="w-full md:w-1/2 space-y-6">
-              <h1 className="text-5xl md:text-6xl font-bold text-gradient-blue-green leading-tight">Hello!</h1>
-              <div className="w-20 h-1 bg-gradient-blue-green"></div>
-              <p className="text-xl text-slate-700">
-                I'm Thokozile Msoni, a cybersecurity professional with a creative approach to solving complex
-                technological challenges. My work combines technical expertise with innovative thinking to develop
-                robust security solutions.
-              </p>
-              <div className="flex flex-wrap gap-2 mt-2">
-                <span className="bg-gradient-blue-green text-white px-3 py-1 rounded-full text-sm">
-                  Network Security
-                </span>
-                <span className="bg-gradient-blue-green text-white px-3 py-1 rounded-full text-sm">
-                  Artificial Intelligence
-                </span>
-                <span className="bg-gradient-blue-green text-white px-3 py-1 rounded-full text-sm">
-                  Web Development
-                </span>
-              </div>
-              <p className="text-lg italic font-medium text-gradient-blue-green">"Create more, consume less"</p>
-              <div className="flex gap-4 pt-4">
-                <Button className="bg-gradient-blue-green hover:opacity-90">View Projects</Button>
-                <Button
-                  variant="outline"
-                  className="border-primary-500 text-primary-600 hover:bg-primary-50 bg-transparent"
-                >
-                  Contact Me
-                </Button>
-              </div>
-            </div>
-            <div className="w-full md:w-1/2 flex justify-center items-center">
-              <div className="image-frame w-full max-w-md transform hover:scale-105 transition-transform duration-300">
-                <Image
-                  src="/images/security-sea.jpg"
-                  alt="Security in a Sea of Foes"
-                  width={500}
-                  height={700}
-                  className="w-full h-auto"
-                />
-              </div>
-            </div>
-          </section>
+          <HeroSection />
 
-          {/* Resume Download Section */}
-          <section className="py-16 relative">
-            <div className="absolute -top-10 -left-10 opacity-5">
-              <Image src="/images/decorative/clipboard-gear.jpeg" alt="Clipboard" width={100} height={100} />
-            </div>
-            <div className="absolute -bottom-10 -right-10 opacity-5">
-              <Image src="/images/decorative/certificate-check.jpeg" alt="Certificate" width={80} height={80} />
-            </div>
-            <ResumeDownload resumeUrl="https://docs.google.com/document/d/1j7VDXhcyHmkZ2ZyaToRYcDr4oQeVNqkx/edit" />
-          </section>
-
-          {/* Projects Section */}
-          <section id="projects" className="py-16 relative">
-            <SectionIcons section="projects" />
-            <h2 className="text-4xl font-bold text-gradient-blue-green mb-2">Projects</h2>
-            <div className="w-20 h-1 bg-gradient-blue-green mb-8"></div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              <ProjectCard
-                title="MALICE"
-                description="An advanced neural network system designed to detect and analyze potential cybersecurity threats in real-time."
-                imageUrl="/images/neural-network.jpg"
-                githubUrl="https://github.com/zile-sec/MALICE-.git"
-                technologies={["Python", "TensorFlow", "Cybersecurity", "Machine Learning"]}
-              />
-              <ProjectCard
-                title="Zed Blockchain Portal"
-                description="A comprehensive blockchain portal that provides secure and transparent transaction management."
-                imageUrl="/images/blockchain-portal.jpg"
-                githubUrl="https://github.com/zile-sec/zed-portal.git"
-                technologies={["Blockchain", "JavaScript", "React", "Web3"]}
-                className="md:translate-y-12"
-              />
-              <ProjectCard
-                title="Minimalist Clock App"
-                description="A sleek, minimalist clock application with customizable features and intuitive user interface."
-                imageUrl="/images/clock-app.jpg"
-                githubUrl="https://github.com/zile-sec/MY_clock.git"
-                technologies={["Flutter", "Dart", "UI/UX", "Mobile Development"]}
-                className="lg:translate-y-24"
-              />
-            </div>
-          </section>
+          <GitHubProjectsSection />
 
           {/* Experience Section */}
           <section className="relative">
@@ -155,22 +71,21 @@ export default function Home() {
                     </div>
                   </div>
                   <div className="w-full md:w-2/3 text-center md:text-left">
-                    <h3 className="text-2xl md:text-3xl font-bold text-gradient-blue-green mb-4">The Spider-Verse</h3>
+                    <h3 className="text-2xl md:text-3xl font-bold text-gradient-blue-green mb-4">Digital Assembly</h3>
                     <p className="text-lg text-slate-700 leading-relaxed">
-                      I founded and manage The Spider-Verse, a cross-disciplinary professional community dedicated to
-                      advancing technical careers. This platform serves as a focused hub where developers, engineers,
-                      and IT professionals showcase their latest works and engage in the strategic analysis of critical
-                      technology trends.
+                      I founded and moderate Digital Assembly, a growing daily.dev community focused on cybersecurity,
+                      AI/ML, DevOps, and cloud. I curate technical discussions and resources, and uphold community
+                      guidelines that keep engagement constructive and on-topic.
                     </p>
                     <div className="mt-6">
                       <a
-                        href="https://dly.to/RCXdaIN3Si2"
+                        href="https://dly.to/EvSrjcFpDKq"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-block"
                       >
                         <Button className="bg-gradient-blue-green hover:opacity-90">
-                          Join The Spider-Verse
+                          Join Digital Assembly
                           <ExternalLink className="ml-2 h-4 w-4" />
                         </Button>
                       </a>
@@ -188,8 +103,8 @@ export default function Home() {
             <div className="w-20 h-1 bg-gradient-blue-green mb-8"></div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <CommunityCard
-                title="Tech Community Leader"
-                description="Active participant in the tech community, sharing insights on cybersecurity, project updates, and engaging in thought-provoking discussions on daily.dev, where I also manage my own squad."
+                title="Digital Assembly Founder & Moderator"
+                description="Founded and moderate a growing daily.dev community focused on cybersecurity, AI/ML, DevOps, and cloud—curating useful technical discussions and resources while keeping engagement constructive and on-topic."
                 backgroundImage="/placeholder.svg?key=tech-community"
                 icon={<Users size={180} strokeWidth={1} />}
               />
